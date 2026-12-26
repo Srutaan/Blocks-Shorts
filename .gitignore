@@ -1,0 +1,25 @@
+# installed or generated
+node_modules/
+build/
+out/
+__pycache__/
+.venv/
+.remotion/
+
+# never publish: recordings, renders, secrets
+audio/
+music/
+*.wav
+*.mp3
+*.m4a
+*.mp4
+*.mov
+*.webm
+.env
+.env.*
+*.key
+*.pem
+
+.DS_Store
+Thumbs.db
+*.log
